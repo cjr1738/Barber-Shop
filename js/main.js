@@ -58,17 +58,17 @@ const navLinks = [
 const services = [
     {
         id: 1, 
-        title: "Classic Haircut",
+        title: "Signature Cut",
         image: "assets/feature-1.jpg",
-        alt: "Classic Haircut",
+        alt: "Signature Cut",
         description: "Timeless cuts with modern precision-tailored to your style.",
-        price: 25,
+        price: 50,
         popular: true,
         details: [
             "Consultation with your barber before the cut begins.",
             "Hair sectioning and shape-up based on your preferred style.",
             "Professional clippers, trimmers, and shears used for precision.",
-            "Neckline cleanup and finishing touches included.",
+            "Detailing around temples, neckline, and beard area if needed.",
             "Light styling product applied for a clean final look."
         ]
     },
@@ -78,7 +78,7 @@ const services = [
         image: "assets/feature-4.jpeg",
         alt: "Beard Trim",
         description: "Shape line-up, and refine your beard for a clean finish.",
-        price: 15,
+        price: 40,
         popular: false,
         details: [
             "Beard assessment and shaping based on face structure.",
@@ -90,11 +90,11 @@ const services = [
     },
     {
         id: 3,
-        title: "Straight Razor Shave",
+        title: "Hot Towel Shave",
         image: "assets/feature-3.jpg",
-        alt: "Straight Razor Shave",
+        alt: "Hot Towel Shave",
         description: "Hot towel, smooth shave, and classic barbershop experience.",
-        price: 30,
+        price: 50,
         popular: true,
         details: [
             "Hot towel prep to soften facial hair and open pores.",
@@ -106,11 +106,11 @@ const services = [
     },
     {
         id: 4,
-        title: "Fade & Style",
+        title: "Signature Executive Cut",
         image: "assets/feature-2.jpg",
-        alt: "Fade haircut",
-        description: "A clean fade with finishing detail for a sharp, modern look.",
-        price: 35, 
+        alt: "Signature Executive Cut",
+        description: "A signature taper, buzz cut or fade/trim with a beard trim and hair wash.",
+        price: 80, 
         popular: false,
         details: [
             "Style consultation before clipper work begins.",
@@ -122,11 +122,11 @@ const services = [
     },
     {
         id: 5, 
-        title: "Kids Cut",
-        image: "assets/feature-1.jpg",
-        alt: "Kids Cut",
+        title: "Junior Cut",
+        image: "assets/feature-0.jpg",
+        alt: "Junior Cut",
         description: "Clean, comfortable haircut service for younger clients.",
-        price: 20,
+        price: 45,
         popular: false,
         details: [
             "Simple consultation with child and parent if needed.",
@@ -138,11 +138,11 @@ const services = [
     },
     {
         id: 6,
-        title: "Head Shave",
+        title: "Classic Head Shave",
         image: "assets/feature-3.jpg",
-        alt: "Head Shave",
+        alt: "Classic Head Shave",
         description: "Smooth head shave with classic barbershop treatment.",
-        price: 28,
+        price: 35,
         popular: true,
         details: [
             "Scalp prep with warm towel treatment.",
@@ -408,7 +408,7 @@ const setupScrollShiftCards = () => {
 // ----- Event Listeners -----
 if (menuBtn) 
     menuBtn.addEventListener("click", toggleMobileMenu);
-}
+
     
 if (mobileMenu) {
         mobileMenu.addEventListener("click", (event) => {
