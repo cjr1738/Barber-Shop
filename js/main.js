@@ -139,7 +139,7 @@ const services = [
     {
         id: 6,
         title: "Classic Head Shave",
-        image: "assets/feature-3.jpg",
+        image: "assets/feature-5.jpg",
         alt: "Classic Head Shave",
         description: "Smooth head shave with classic barbershop treatment.",
         price: 35,
